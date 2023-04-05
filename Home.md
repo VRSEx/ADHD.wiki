@@ -1,3 +1,4 @@
+![](https://github.com/VRSEx/ADHD/blob/main/ADHD-Logo-Trans-6.png?raw=true)
 # Welcome to the ADHD wiki!
 
 Advanced Divergent Human Development is a team of passionate individuals from diverse backgrounds, working towards a common goal of improving the lives of individuals on the autism spectrum. As neurodivergent individuals ourselves, we have experienced firsthand the unique challenges that come with being on the autism spectrum. We believe that every neurodivergent individual deserves equal opportunities to succeed in life, and that is why we are assembling a team of neurodivergent individuals and advanced artificial intelligence models to work together to provide direct assistance and support.
