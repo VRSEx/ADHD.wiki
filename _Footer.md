@@ -1,1 +1,0 @@
-### Advanced Divergent Human Development
