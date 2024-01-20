@@ -1,7 +1,7 @@
 **CustomGPT - Specialists**
 
-[ASSISTANT](https://chat.openai.com/g/g-klDvEHCMw-assistant)
-[ConspiracyGPT](https://chat.openai.com/g/g-jwoLMAy47-conspiracygpt)
+https://chat.openai.com/g/g-klDvEHCMw-assistant
+https://chat.openai.com/g/g-jwoLMAy47-conspiracygpt
 https://chat.openai.com/g/g-uPrsbSLNq-grok
 https://chat.openai.com/g/g-0SbuqoyYT-campaign-pro
 https://chat.openai.com/g/g-fpCgSWgcA-truthgpt
